@@ -2,8 +2,7 @@
 
 Sales analysis of a Kaggle dataset using Excel, MySQL and Power BI.
 
-![Dashboard](<img width="959" height="539" alt="dashboard" src="https://github.com/user-attachments/assets/ca512466-0611-4a58-ad57-7b972785773b" />
-)
+<img width="959" height="539" alt="dashboard" src="https://github.com/user-attachments/assets/ca512466-0611-4a58-ad57-7b972785773b" />
 
 ## Key findings (delivered orders)
 - £182,954.80 revenue and £100,840.30 net profit (55.1% margin) from 2,964 orders
