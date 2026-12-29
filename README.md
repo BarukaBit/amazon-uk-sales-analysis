@@ -1,6 +1,6 @@
 # Amazon UK Sales Analysis
 
-Sales analysis of a Kaggle dataset using Excel, MySQL and Power BI.
+Sales analysis of a Source: [Amazon E-Commerce Marketplace Dataset](https://www.kaggle.com/datasets/tundesundayadebayo/amazon-e-commerce-marketplace-dataset) by tundesundayadebayo on Kaggle. using Excel, MySQL and Power BI.
 
 <img width="959" height="539" alt="dashboard" src="https://github.com/user-attachments/assets/ca512466-0611-4a58-ad57-7b972785773b" />
 
